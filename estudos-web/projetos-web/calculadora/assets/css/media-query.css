@@ -1,0 +1,13 @@
+@charset "UTF-8";
+
+@media screen and (min-width: 600px) {
+    section {
+        width: 600px;
+        margin: auto;
+    }
+    
+    #corpoCalc {
+        width: 600px;
+        margin: auto;
+    }
+}

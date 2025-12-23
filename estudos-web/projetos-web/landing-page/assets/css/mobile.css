@@ -1,0 +1,421 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+body {
+    font-family: 'Roboto';
+}
+
+p {
+    font-weight: 400;
+    font-size: 110%;
+}
+
+button {
+    cursor: pointer;
+}
+
+header {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    height: 60px;
+    border: 1px solid black;
+}
+
+div#logo {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    grid-column: 1/1;
+}
+
+div#logo > img {
+    width: 90%;
+}
+
+menu {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    grid-column: 2/2;
+}
+
+button#btnMenuHamburguer {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    border: none;
+}
+
+button#btnMenuHamburguer > img {
+    width: 50%;
+}
+
+div#btnsMenu {
+    display: none;
+}
+
+div#headerCta {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+button#btnCtaH {
+    background-color: #007BFF;
+    color: black;
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px 15px;
+    width: 110%;
+    grid-column: 3/3;
+    text-align: center;
+}
+
+button#btnCtaH:hover {
+    background-color: #005BB5;
+    color: white;
+    border: 1px solid white;
+}
+
+div#menu {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+div#menu > a {
+    width: 100%;
+    text-decoration: none;
+    text-align: center;
+    color: #333;
+    padding: 5px;
+}
+
+div#menu > a:hover {
+    color: #007BFF;
+}
+
+section {
+    margin-bottom: 80px;
+}
+
+section#principal {
+    background-image: url('../imgs/imagem-tec-principal.jpg');
+    background-position: center center;
+    background-size: cover;
+    height: 50vh;
+}
+
+section#principal h1 {
+    color: white;
+    text-shadow: 1px 1px rgba(0, 0, 0, 0.1);
+    font-weight: 700;
+    text-align: center;
+}
+
+section#principal p {
+    color: rgba(255, 255, 255, 0.9);
+    text-align: center;
+    margin: 20px 0px;
+}
+
+div#conteudoPrincipal {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 18, 0.568);
+    height: 50vh;
+}
+
+button#btnCtaP {
+    padding: 12px 20px;
+    text-align: center;
+    background-color: #007BFF;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+button#btnCtaP:hover {
+    transition: 0.3s;
+    background-color: #005BB5;
+    color: white;
+    border: 1px solid white;
+}
+
+section#sobre {
+    padding: 20px;
+    background-color: white;
+}
+
+section#sobre > ul {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+section#sobre li {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+    list-style: none;
+    text-align: center;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.150);
+    border-radius: 5px;
+    padding: 20px 15px;
+}
+
+section#sobre li > img {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 10px;
+}
+
+section#sobre h1 {
+    font-weight: 600;
+    color:#333;
+}
+
+section#sobre li > p {
+    color: #555;
+    line-height: 1.4;
+}
+
+div#imgEquipe {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+div#imgEquipe > img {
+    width: 90%;
+    border-radius: 10px;
+}
+
+section#servicos {
+    background-color: #ccc;
+    padding: 20px;
+}
+
+section#servicos > h1 {
+    margin-bottom: 20px;
+}
+
+div#cardsServico > div {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #ccc;
+    border-radius: 5px;
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.05);
+}
+
+div#cardsServico > div:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+div#cardsServico h2 {
+    font-weight: 600;
+    color: #333;
+}
+
+div#cardsServico p {
+    color: #555;
+    margin-top: 5px;
+}
+
+div#cardsServico img {
+    width: 50px;
+    height: 50px;
+}
+
+section#depoimentos {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+section#depoimentos > h1 {
+    margin-bottom: 50px;
+}
+
+img#setaDireita, img#setaEsquerda {
+    position: absolute;
+    width: 60px;
+}
+
+img#setaDireita {
+    left: 75%;
+    cursor: pointer;
+}
+
+img#setaEsquerda {
+    right: 75%;
+    cursor: pointer;
+}
+
+div#carroselDepoimentos > div {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    text-align: center;
+}
+
+div#carroselDepoimentos img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid #007BFF;
+    margin-bottom: 20px;
+}
+
+div#carroselDepoimentos > div#depoimento1 {
+    display: flex;
+}
+
+div#carroselDepoimentos > div#depoimento2 {
+    display: none;
+}
+
+div#carroselDepoimentos > div#depoimento3 {
+    display: none;
+}
+
+p#Nome {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p#cargo {
+    color: #777;
+    margin-bottom: 10px;
+}
+
+p#depoimento {
+    text-align: center;
+    font-style: italic;
+    color: #555;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+section#cta {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #007BFF;
+    margin: 60px 0px;
+}
+
+section#cta > h2 {
+    font-weight: 700;
+    text-align: center;
+    color: white;
+    margin-bottom: 24px;
+}
+
+section#cta > button {
+    background-color: white;
+    color: #007BFF;
+    font-weight: 600;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+section#cta > button:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+section#contato > form > div {
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+section#contato input {
+    border: 1px solid black;
+    border-radius: 4px;
+    padding: 10px;
+    width: 90%;
+}
+
+div#formEnviar > input {
+    padding: 12px 20px;
+    background-color: #007BFF;
+    color: black;
+    border-radius: 5px;
+}
+
+div#formEnviar > input:hover {
+    background-color: #005BB5;
+    color: white;
+}
+
+div#infoContato {
+    padding: 40px;
+    margin: 30px 0px;
+}
+
+div#infoContato p {
+    color: #555;
+    font-size: 18px;
+}
+
+div#redesSociais {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    margin: 25px 0px;
+}
+
+div#redesSociais > img {
+    width: 32px;
+    padding: 10px;
+}
+
+div#redesSociais > img:hover {
+    transform: scale(1.60);
+}
+
+div#imgMapa > iframe {
+    width: 100%;
+    height: 200px;
+}
+
+footer {
+    background-color: #002B5B;
+}
+
+footer > p {
+    color: #eee;
+    text-align: center;
+    padding: 15px;
+}

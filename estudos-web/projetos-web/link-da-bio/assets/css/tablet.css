@@ -1,0 +1,36 @@
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    h1 {
+        font-size: 34px;
+    }
+    
+    h2 {
+        font-size: 24px;
+        font-weight: 400;
+    }
+    
+    p {
+        font-size: 19px;
+        font-weight: bold;
+    }
+
+    section#banner {
+        width: 100%;
+    }
+
+    section#conteudo {
+        width: 690px;
+    }
+
+    div#img {
+        margin-top: -110px;
+    }
+
+    div#img > img {
+        width: 200px;
+        height: 190px;
+    }
+
+    a.links {
+        font-size: 20px;
+    }
+}
