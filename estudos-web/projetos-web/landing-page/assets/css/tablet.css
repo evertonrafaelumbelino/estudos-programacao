@@ -1,0 +1,217 @@
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    header {
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    button#btnMenuHamburguer {
+        display: none;
+    }
+
+    div#btnsMenu {
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: center;
+        align-items: center;
+    }
+
+    div#btnsMenu > a {
+        text-decoration: none;
+        text-align: center;
+        color: #333;
+        padding: 10px;
+    } 
+
+    div#btnsMenu > a:hover {
+        color: #007BFF;
+    }
+
+    section#principal p {
+        font-size: 18px;
+    }
+
+    section#principal h1 {
+        font-size: 36px;
+    }
+    
+    section#sobre {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        grid-template-rows: -100% -100%;
+        place-items: center;
+        text-align: center;
+    }
+
+    div#sobreTexto {
+        grid-column: 1/1;
+        grid-row: 1/1;
+    }
+
+    section#sobre > h1 {
+        font-size: 28px;
+    }
+
+    section#sobre > p {
+        width: 80%;
+    }
+
+    section#sobre > ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-content: center;
+        place-items: center;
+        grid-column: 1/3;
+        grid-row: 2/2;
+    }
+
+    section#sobre li {
+        width: 80%;
+    }
+
+    section#sobre li > img {
+        width: 70px;
+        height: 70px;
+    }
+
+    div#imgEquipe {
+        grid-column: 2/2;
+        grid-row: 1/1;
+        width: 100%;
+    }
+
+    section#servicos > h1 {
+        font-size: 28px;
+    }
+
+    div#cardsServico {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        place-items: center;
+        justify-content: center;
+    }
+
+    div#cardsServico > div {
+        margin: 10px;
+    }
+
+    div#cardsServico > h2 {
+        font-size: 18px;
+    }
+
+    div#cardsServico > p {
+        font-size: 14px;
+    }
+
+    div#cardsServico img {
+        width: 120px;
+        height: 120px;
+    }
+
+    img#setaDireita {
+        left: 75%;
+        width: 100px;
+    }
+    
+    img#setaEsquerda {
+        right: 75%;
+        width: 100px;
+    }
+
+    section#depoimentos > h1 {
+        font-size: 26px;
+    }
+
+    div#carroselDepoimentos img {
+        width: 150px;
+        height: 150px;
+    }
+
+    p#Nome {
+        font-weight: 600;
+        color: #333;
+        font-size: 22px;
+    }
+    
+    p#cargo {
+        color: #777;
+        font-size: 22px;
+    }
+    
+    p#depoimento {
+        text-align: center;
+        font-style: italic;
+        color: #555;
+        margin-top: 10px;
+        font-size: 22px;
+    }
+
+    section#cta > h2 {
+        font-size: 32px;
+    }
+
+    section#cta > button {
+        padding: 20px 36px;
+        font-size: 16px;
+    }
+
+    section#contato {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        grid-template-rows: -100% -100% -100%;
+        justify-content: center;
+        align-items: center;
+    }
+
+    section#contato > form {
+        grid-column: 2/2;
+        grid-row: 1/1;
+        width: 100%;
+    }
+
+    div#infoContato {
+        grid-column: 1/1;
+        grid-row: 1/1;
+    }
+
+    div#infoContato p {
+        font-size: 22px;
+    }
+
+    div#formEnviar > input {
+        font-size: 20px;
+    }
+
+    div#redesSociais {
+        grid-column: 1/3;
+        grid-row: 2/2;
+    }
+
+    div#redesSociais > img {
+        width: 40px;
+    }
+
+    div#redesSociais > img:hover {
+        transform: scale(1.60);
+    }
+
+    div#imgMapa {
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: center;
+        align-items: center;
+        grid-column: 1/3;
+        grid-row: 3/3;
+    }
+
+    div#imgMapa > iframe {
+        border-radius: 10px;
+        width: 700px;
+    }
+
+    footer > p {
+        font-size: 20px;
+        padding: 20px;
+    }
+}
